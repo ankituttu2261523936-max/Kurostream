@@ -1,0 +1,15 @@
+{
+  "name": "KuroStream — Live Anime & Hindi Dubbed Streaming",
+  "short_name": "KuroStream",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#07070c",
+  "theme_color": "#e11d48",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

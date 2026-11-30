@@ -1,0 +1,16 @@
+{
+  "name": "kurostream-anime",
+  "version": "1.0.0",
+  "description": "KuroStream — Live Anime & Hindi Dubbed Streaming Platform with Supabase PostgreSQL, HLS/MP4 Video Player, Live Streaming & Mobile-First Admin Dashboard",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "seed": "node src/db/seed.js",
+    "test": "node tests/run-all.js"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}

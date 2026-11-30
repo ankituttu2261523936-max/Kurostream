@@ -1,0 +1,18 @@
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+
+# Runtime SQLite & Uploaded Media
+data/
+!data/.gitkeep
+
+# Dependencies & Build
+node_modules/
+.next/
+dist/
+coverage/
+
+# OS / Editor
+.DS_Store
+*.log
